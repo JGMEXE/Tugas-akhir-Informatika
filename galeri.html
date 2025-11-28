@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Kantin</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS khusus untuk halaman Galeri */
+        .galeri-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .galeri-grid img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📸 Galeri Kantin Kami</h1>
+        <nav>
+            <ul>
+                <li><a href="Kantin Debritto.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="pesan.html">Pesan Sekarang</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Lihat Suasana Kantin dan Makanan Kami!</h2>
+        
+        <div class="galeri-grid">
+            <img src="placeholder-1.jpg" alt="Suasana Kantin">
+            <img src="placeholder-2.jpg" alt="Hidangan Nasi Goreng">
+            <img src="placeholder-3.jpg" alt="Area Tempat Duduk">
+            <img src="placeholder-4.jpg" alt="Minuman Segar">
+        </div>
+        <p style="text-align: center; margin-top: 20px;">*Untuk melihat gambar, Anda harus menambahkan file gambar ke folder yang sama dan mengganti nama filenya.</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Kantin Sekolah Jaya | Dibuat dengan semangat!</p>
+    </footer>
+</body>
+</html>

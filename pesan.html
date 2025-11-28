@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pemesanan Kantin</title>
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        /* CSS KHUSUS UNTUK FORM */
+        .form-pesanan {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            max-width: 550px;
+            margin: 30px auto; /* Memposisikan form di tengah */
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #4CAF50; /* Warna Hijau Kantin */
+        }
+        .form-group input[type="text"],
+        .form-group input[type="number"],
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-sizing: border-box; 
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #4CAF50; /* Border hijau saat fokus */
+            outline: none;
+        }
+        .form-group button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            width: 100%;
+            transition: background-color 0.3s;
+        }
+        .form-group button:hover {
+            background-color: #45a049;
+        }
+        .catatan-statis {
+            text-align: center;
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #ffe5e5;
+            color: #cc0000;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🛒 Form Pemesanan Kantin</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="pesan.html">Pesan Sekarang</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Mohon Isi Detail Pesanan Anda</h2>
+        
+        <div class="form-pesanan">
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap:</label>
+                    <input type="text" id="nama" name="nama" placeholder="Contoh: Budi Santoso" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="kelas">Kelas/Unit:</label>
+                    <input type="text" id="kelas" name="kelas" placeholder="Contoh: X IPA 1" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="pesanan">Pilih Menu:</label>
+                    <select id="pesanan" name="pesanan" required>
+                        <option value="">-- Pilih Menu (Lihat di Halaman Menu) --</option>
+                        <option value="nasi-goreng">Nasi Goreng Spesial</option>
+                        <option value="bakso">Bakso Kuah Hangat</option>
+                        <option value="roti-bakar">Roti Bakar Cokelat Keju</option>
+                        <option value="esteh">Es Teh Manis</option>
+                        <option value="jusjeruk">Jus Jeruk Segar</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="jumlah">Jumlah Item:</label>
+                    <input type="number" id="jumlah" name="jumlah" min="1" value="1" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="catatan">Catatan Tambahan (misalnya: "Tidak pakai pedas"):</label>
+                    <textarea id="catatan" name="catatan" rows="3" placeholder="Masukkan catatan tambahan jika ada."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit">Kirim Pesanan (Hanya Demo)</button>
+                </div>
+
+                <p class="catatan-statis">
+                    **PERHATIAN:** Ini adalah website statis. Tombol kirim **tidak akan mengirimkan pesanan** ke sistem kantin. Ini hanya untuk tujuan demonstrasi desain.
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Kantin Sekolah Jaya | Dibuat dengan semangat!</p>
+    </footer>
+</body>
+</html>
